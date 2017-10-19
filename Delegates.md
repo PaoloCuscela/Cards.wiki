@@ -1,0 +1,1 @@
+![https://raw.githubusercontent.com/PaoloCuscela/Cards/master/Images/Delegates.png](https://raw.githubusercontent.com/PaoloCuscela/Cards/master/Images/Delegates.png)
