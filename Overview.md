@@ -7,25 +7,25 @@
 - Make sure you have **Cocoapods Command Line** installed on your Mac
 - Open Terminal app and move to your project folder:
 
-```
+```javascript
 cd ~/path/to/your/project/
 ```
 
 - Init a new Podfile:
 
-```
+```javascript
  pod init
 ```
 
 - Paste this below #Pods for 'Your project' in the pod file
 
-```
+```javascript
 pod 'Cards'
 ```
 
  - Save, return to terminal and do a pod install
 
- ```
+ ```javascript
  pod install
  ```
  
