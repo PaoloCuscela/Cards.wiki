@@ -74,7 +74,7 @@ card.textColor = UIColor.white
     
 let detailVC = storyboard?.instantiateViewController(withIdentifier: "CardContent")
 // Or init a new one and programmatically design its view 
-card.detailView = detailVC?.view
+card.shouldPresent(detailVC.view, from: self)
     
 view.addSubview(card)
 ```
