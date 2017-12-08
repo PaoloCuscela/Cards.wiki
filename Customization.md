@@ -74,7 +74,6 @@ var delegate: CardDelegate?	// Delegate protocol for intercepting actions
 ```swift
 @IBInspectable public var titleSize:CGFloat = 26
 @IBInspectable public var subitleSize:CGFloat = 17
-@IBInspectable public var blurEffect: UIBlurEffectStyle = .extraLight	// The style of the blur effect below content
 
 ```
 
